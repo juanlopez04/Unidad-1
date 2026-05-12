@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Judrian_U1", "Judrian_U1.csproj", "{D351E767-D563-4FD1-A463-8F73FE84D23D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D351E767-D563-4FD1-A463-8F73FE84D23D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D351E767-D563-4FD1-A463-8F73FE84D23D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D351E767-D563-4FD1-A463-8F73FE84D23D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D351E767-D563-4FD1-A463-8F73FE84D23D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5CB7B15A-1128-47DC-AF7A-533566872E36}
+	EndGlobalSection
+EndGlobal

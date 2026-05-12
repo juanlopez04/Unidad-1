@@ -1,0 +1,16 @@
+C:\Users\intel\Desktop\APS_Eq_4_U1\bin\Debug\APS_Eq_4_U1.exe.config
+C:\Users\intel\Desktop\APS_Eq_4_U1\bin\Debug\APS_Eq_4_U1.exe
+C:\Users\intel\Desktop\APS_Eq_4_U1\bin\Debug\APS_Eq_4_U1.pdb
+C:\Users\intel\Desktop\APS_Eq_4_U1\obj\Debug\Judrian_U1.csproj.AssemblyReference.cache
+C:\Users\intel\Desktop\APS_Eq_4_U1\obj\Debug\APS_Eq_4_U1.exe.config
+C:\Users\intel\Desktop\APS_Eq_4_U1\obj\Debug\Judrian_U1.csproj.CoreCompileInputs.cache
+C:\Users\intel\Desktop\APS_Eq_4_U1\obj\Debug\APS_Eq_4_U1.exe
+C:\Users\intel\Desktop\APS_Eq_4_U1\obj\Debug\APS_Eq_4_U1.pdb
+C:\Users\intel\Desktop\Judrian_U1\bin\Debug\APS_Eq_4_U1.exe.config
+C:\Users\intel\Desktop\Judrian_U1\bin\Debug\APS_Eq_4_U1.exe
+C:\Users\intel\Desktop\Judrian_U1\bin\Debug\APS_Eq_4_U1.pdb
+C:\Users\intel\Desktop\Judrian_U1\obj\Debug\Judrian_U1.csproj.AssemblyReference.cache
+C:\Users\intel\Desktop\Judrian_U1\obj\Debug\APS_Eq_4_U1.exe.config
+C:\Users\intel\Desktop\Judrian_U1\obj\Debug\Judrian_U1.csproj.CoreCompileInputs.cache
+C:\Users\intel\Desktop\Judrian_U1\obj\Debug\APS_Eq_4_U1.exe
+C:\Users\intel\Desktop\Judrian_U1\obj\Debug\APS_Eq_4_U1.pdb

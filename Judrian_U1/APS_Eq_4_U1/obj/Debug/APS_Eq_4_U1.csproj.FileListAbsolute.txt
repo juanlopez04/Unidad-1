@@ -1,0 +1,7 @@
+C:\Users\trave\Desktop\universidad\Codigos\APS_Eq_4_U1\bin\Debug\APS_Eq_4_U1.exe.config
+C:\Users\trave\Desktop\universidad\Codigos\APS_Eq_4_U1\bin\Debug\APS_Eq_4_U1.exe
+C:\Users\trave\Desktop\universidad\Codigos\APS_Eq_4_U1\bin\Debug\APS_Eq_4_U1.pdb
+C:\Users\trave\Desktop\universidad\Codigos\APS_Eq_4_U1\obj\Debug\APS_Eq_4_U1.csproj.AssemblyReference.cache
+C:\Users\trave\Desktop\universidad\Codigos\APS_Eq_4_U1\obj\Debug\APS_Eq_4_U1.csproj.CoreCompileInputs.cache
+C:\Users\trave\Desktop\universidad\Codigos\APS_Eq_4_U1\obj\Debug\APS_Eq_4_U1.exe
+C:\Users\trave\Desktop\universidad\Codigos\APS_Eq_4_U1\obj\Debug\APS_Eq_4_U1.pdb
